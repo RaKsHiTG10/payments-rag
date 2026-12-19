@@ -1,0 +1,9 @@
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+requests
+pydantic
+boto3
+pytest
+httpx

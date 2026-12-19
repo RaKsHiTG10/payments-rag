@@ -1,0 +1,52 @@
+{"id": "a00", "question": "Which organisation built the system that lets people move money between bank accounts instantly using a phone number or a virtual address?", "gold": ["Unified Payments Interface"], "answerable": true, "split": "dev"}
+{"id": "a01", "question": "What do you call the identifier that replaces bank details when sending money through the Indian instant payments app system?", "gold": ["Unified Payments Interface"], "answerable": true, "split": "test"}
+{"id": "a02", "question": "How often are transfers settled in the Indian nationwide electronic transfer system that works in batches?", "gold": ["National Electronic Funds Transfer"], "answerable": true, "split": "dev"}
+{"id": "a03", "question": "Who operates the electronic funds transfer network that moves money from one bank account to another in batches in India?", "gold": ["National Electronic Funds Transfer"], "answerable": true, "split": "test"}
+{"id": "a04", "question": "Why do systems that settle large payments one by one in real time lower the risk between banks?", "gold": ["Real-time gross settlement"], "answerable": true, "split": "dev"}
+{"id": "a05", "question": "Which accounts are used to settle interbank payments individually and immediately in central bank systems?", "gold": ["Real-time gross settlement"], "answerable": true, "split": "test"}
+{"id": "a06", "question": "Which payment service did the national payments body first pilot with four member banks, and which later instant payment app system is built on top of it?", "gold": ["Immediate Payment Service"], "answerable": true, "split": "dev"}
+{"id": "a07", "question": "Which organisation launched the instant interbank transfer service that works on holidays through mobile banking?", "gold": ["Immediate Payment Service"], "answerable": true, "split": "test"}
+{"id": "a08", "question": "What does the service that approves card payments for an online store do between the shop and the bank?", "gold": ["Payment gateway"], "answerable": true, "split": "dev"}
+{"id": "a09", "question": "Between which two parties does the web service that authorizes online card payments pass the transaction information?", "gold": ["Payment gateway"], "answerable": true, "split": "test"}
+{"id": "a10", "question": "What is it called when a card holder disputes a charge and the money is taken back from the merchant?", "gold": ["Chargeback"], "answerable": true, "split": "dev"}
+{"id": "a11", "question": "What is friendly fraud when customers dispute purchases they actually made?", "gold": ["Chargeback"], "answerable": true, "split": "test"}
+{"id": "a12", "question": "How does swapping a sensitive card number for a harmless substitute value help stop data theft?", "gold": ["Tokenization (data security)"], "answerable": true, "split": "dev"}
+{"id": "a13", "question": "How is replacing data with a surrogate different from encrypting it?", "gold": ["Tokenization (data security)"], "answerable": true, "split": "test"}
+{"id": "a14", "question": "Which security standard must companies follow if they store or process card data?", "gold": ["Payment Card Industry Data Security Standard"], "answerable": true, "split": "dev"}
+{"id": "a15", "question": "How many requirements does the standard for protecting cardholder data have, and into how many groups are they organised?", "gold": ["Payment Card Industry Data Security Standard"], "answerable": true, "split": "test"}
+{"id": "a16", "question": "Which protocol adds an extra login step such as a one-time code for online card purchases?", "gold": ["3-D Secure"], "answerable": true, "split": "dev"}
+{"id": "a17", "question": "What changes for the merchant when the issuer authenticated the cardholder in an online transaction?", "gold": ["3-D Secure"], "answerable": true, "split": "test"}
+{"id": "a18", "question": "What does the chip card standard named after three payment networks do to stop counterfeit cards?", "gold": ["EMV"], "answerable": true, "split": "dev"}
+{"id": "a19", "question": "What is the difference between verifying a chip card with a PIN and verifying it with a signature?", "gold": ["EMV"], "answerable": true, "split": "test"}
+{"id": "a20", "question": "Who pays the fee that goes to the card issuing bank on every card payment?", "gold": ["Interchange fee"], "answerable": true, "split": "dev"}
+{"id": "a21", "question": "Why do regulators put a ceiling on the fee paid to issuers for debit card payments?", "gold": ["Interchange fee"], "answerable": true, "split": "test"}
+{"id": "a22", "question": "Which financial institution processes card payments for a shop and receives the money from the card network?", "gold": ["Acquiring bank"], "answerable": true, "split": "dev"}
+{"id": "a23", "question": "What risk does a bank take when it signs a shop up to accept cards?", "gold": ["Acquiring bank"], "answerable": true, "split": "test"}
+{"id": "a24", "question": "What kind of bank account does a business need to take credit and debit card payments?", "gold": ["Merchant account"], "answerable": true, "split": "dev"}
+{"id": "a25", "question": "What charges does a business pay for the account that lets it accept card payments?", "gold": ["Merchant account"], "answerable": true, "split": "test"}
+{"id": "a26", "question": "Which US network moves batches of bank transfers such as salary deposits and bill payments?", "gold": ["Automated clearing house"], "answerable": true, "split": "dev"}
+{"id": "a27", "question": "How long do payments take to settle on the network that handles direct deposits in the United States?", "gold": ["Automated clearing house"], "answerable": true, "split": "test"}
+{"id": "a28", "question": "Which European law forces banks to share customer account data with licensed third parties?", "gold": ["Open banking"], "answerable": true, "split": "dev"}
+{"id": "a29", "question": "How do outside providers get access to a customer's bank data with their consent?", "gold": ["Open banking"], "answerable": true, "split": "test"}
+{"id": "a30", "question": "What are the parts of the process banks use to verify who their customers are?", "gold": ["Know your customer"], "answerable": true, "split": "dev"}
+{"id": "a31", "question": "Why do banks have to verify the identity of new clients before opening accounts?", "gold": ["Know your customer"], "answerable": true, "split": "test"}
+{"id": "a32", "question": "What are the three stages used to hide the source of illegally obtained money?", "gold": ["Money laundering"], "answerable": true, "split": "dev"}
+{"id": "a33", "question": "What is smurfing when people split deposits into small amounts?", "gold": ["Money laundering"], "answerable": true, "split": "test"}
+{"id": "a34", "question": "Which Belgian cooperative runs the messaging network banks use for cross-border payment instructions?", "gold": ["SWIFT"], "answerable": true, "split": "dev"}
+{"id": "a35", "question": "What is the purpose of the code that identifies a bank in international transfers?", "gold": ["SWIFT"], "answerable": true, "split": "test"}
+{"id": "a36", "question": "What is the interest free period that lets a customer avoid charges if the full balance is paid on time?", "gold": ["Credit card"], "answerable": true, "split": "dev"}
+{"id": "a37", "question": "What does it mean that a plastic card gives a revolving line of credit?", "gold": ["Credit card"], "answerable": true, "split": "test"}
+{"id": "a38", "question": "How is a card that takes money straight from the holder's bank account different from a credit card?", "gold": ["Debit card"], "answerable": true, "split": "dev"}
+{"id": "a39", "question": "What is the difference between an online and an offline debit card?", "gold": ["Debit card"], "answerable": true, "split": "test"}
+{"id": "a40", "question": "Which short range technology lets a phone tap a terminal to pay?", "gold": ["Mobile payment"], "answerable": true, "split": "dev"}
+{"id": "a41", "question": "What is the method called where a purchase is charged to the customer's phone bill instead of a card?", "gold": ["Mobile payment"], "answerable": true, "split": "test"}
+{"id": "a42", "question": "What do we call a company that offers shops an online service to accept electronic payments?", "gold": ["Payment service provider"], "answerable": true, "split": "dev"}
+{"id": "a43", "question": "Which third-party company sits between consumers and retailers and also offers risk management and fraud protection for electronic payments?", "gold": ["Payment service provider"], "answerable": true, "split": "test"}
+{"id": "u00", "question": "What is the capital city of Australia?", "gold": [], "answerable": false, "split": "dev"}
+{"id": "u01", "question": "How do I bake a loaf of sourdough bread at home?", "gold": [], "answerable": false, "split": "test"}
+{"id": "u02", "question": "Who won the football world cup in 1998?", "gold": [], "answerable": false, "split": "dev"}
+{"id": "u03", "question": "What is the boiling point of liquid nitrogen?", "gold": [], "answerable": false, "split": "test"}
+{"id": "u04", "question": "Explain how a nuclear reactor produces electricity.", "gold": [], "answerable": false, "split": "dev"}
+{"id": "u05", "question": "What is the plot of Shakespeare's Hamlet?", "gold": [], "answerable": false, "split": "test"}
+{"id": "u06", "question": "How many moons does the planet Jupiter have?", "gold": [], "answerable": false, "split": "dev"}
+{"id": "u07", "question": "Which vitamins are found in citrus fruit?", "gold": [], "answerable": false, "split": "test"}
